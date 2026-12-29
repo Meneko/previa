@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-PT">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Joaquim Orlando · Braga | Estudo de Tiago Silva</title>
+<style>
+@font-face{font-family:Archivo;src:url(fontes/archivo-800-latin.woff2)}
+@font-face{font-family:Sans;src:url(fontes/public-sans-400-latin.woff2)}
+@font-face{font-family:Mono;src:url(fontes/ibm-plex-mono-500-latin.woff2)}
+*{box-sizing:border-box}
+:root{--blue:#193faf;--paper:#fff9e9;--orange:#f5532a;--ink:#15264d}
+body{margin:0;background:var(--paper);color:var(--blue);font:17px/1.45 Sans,Arial,sans-serif}
+header,main,footer{max-width:1070px;margin:auto;padding:0 clamp(20px,5vw,56px)}
+header,.actions,.brand,nav,a,summary,.line{display:flex;align-items:center;justify-content:space-between}
+header{height:78px}nav{gap:4px}button{background:none;color:inherit;border:none;cursor:pointer;font:15px Mono,monospace;width:46px;height:44px;border-radius:50%}button[aria-pressed=true]{color:var(--paper);background:var(--blue)}
+.brand,.eyebrow,footer{font:13px/1.5 Mono,monospace;letter-spacing:.04em}
+.brand{gap:10px}.brand svg{width:26px}
+.hero{border-block:1.6px solid;position:relative;padding:clamp(28px,5vw,55px) 0}
+h1,h2,p{margin:0}
+h1{font:clamp(4rem,10vw,7.15rem)/.87 Archivo,Arial,sans-serif;letter-spacing:-.062em;margin:19px 0 23px}
+h1 span{display:block;font:italic 1.07em/.88 'Times New Roman',serif;letter-spacing:-.048em}
+.world{overflow:visible;position:absolute;width:37%;right:1%;top:10%;transform:rotate(-12deg)}
+.hint{font-size:15px;margin-top:3px;color:var(--ink)}.street{font-size:clamp(17px,2.1vw,22px);letter-spacing:-.03em}
+.actions{justify-content:start;gap:14px;margin-top:27px}
+a{color:inherit;text-decoration:none}
+.actions a{padding:0 20px;gap:12px;min-height:54px;border:1.5px solid var(--blue);border-radius:30px;justify-content:center;font:18px Archivo,Arial,sans-serif;letter-spacing:-.03em}
+.actions a:first-child{background:var(--blue);color:var(--paper)}
+.actions svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+h2{font:clamp(26px,4vw,36px)/1.1 Archivo,Arial,sans-serif;letter-spacing:-.045em}
+.guide{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;padding:36px 0}
+.guide p{max-width:36ch;color:var(--ink);margin-top:11px}
+details{border-bottom:1px solid #193faf60}
+summary{list-style:none;cursor:pointer;min-height:54px;gap:8px;font-size:17px;letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}summary::after{content:'+';font:24px Mono,monospace}details[open] summary::after{content:'−'}
+details p{padding:0 5px 18px 0;font-size:16px}
+.guide details p{margin:0}q{display:block;color:var(--blue);font:italic 25px/1.2 'Times New Roman',serif;margin:8px 0}
+footer{padding-bottom:22px;font-size:11px}footer .line{border-top:1px solid;padding-top:16px;gap:10px}
+:lang(pt) [data-en],:lang(en) [data-pt]{display:none}
+@media(max-width:770px){
+header{height:68px}.guide{display:block;padding:26px 0 30px}.guide p{font-size:16px}.guide>div+div{margin-top:12px}
+h1{font-size:clamp(3.35rem,12.6vw,5.6rem)}
+.world{width:32%;right:-2%;top:14%}.actions{gap:10px;margin-top:22px}
+.actions a{font-size:16px;gap:7px;padding:0 14px;min-height:51px;flex:auto}
+}
+@media(max-width:530px){
+h1{font-size:15.2vw;margin:22px 0 21px}
+.world{width:32%;right:-1%;top:20%}
+.eyebrow{font-size:12px}footer .line{display:grid;gap:6px}.brand{font-size:12px;gap:6px}
+}
+@media(max-width:370px){.actions a{padding:0 9px;font-size:15px}.actions{gap:7px}.world{width:30%;top:21%}.brand{letter-spacing:0}}
+</style>
+<header>
+<div class="brand"><svg viewBox="0 0 30 30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="8" r="4"/><circle cx="6" cy="22" r="4"/><path d="M9 10 28 24M9 20 28 6"/><circle cx="15" cy="15" r="1"/></svg> BRAGA, PORTUGAL</div>
+<nav aria-label="Idioma / Language"><button lang="pt" aria-pressed="true">PT</button><button lang="en" aria-pressed="false">EN</button></nav>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span data-pt>CABELEIREIRO</span><span data-en>HAIR SALON</span></div>
+<svg class="world" viewBox="0 0 240 232" aria-hidden="true">
+<defs><path id="circle" d="M120 116m-91 0a91 91 0 1 1 182 0a91 91 0 1 1-182 0"/></defs>
+<g fill="none" stroke="currentColor" stroke-width="2.7">
+<circle cx="120" cy="116" r="108" stroke-width="1.7" stroke-dasharray="2 5"/>
+<circle cx="120" cy="116" r="83"/><circle cx="120" cy="116" r="75"/>
+<g transform="rotate(27 120 116)"><ellipse cx="120" cy="116" rx="45" ry="75"/><ellipse cx="120" cy="116" rx="17" ry="75"/>
+<path d="M45 116H195M53 82Q120 97 187 82M53 150Q120 135 187 150M72 59Q120 75 168 59M72 173Q120 157 168 173"/></g>
+<path d="M46 111C-48 175 51 203 186 119S166 42 160 45" stroke="var(--paper)" stroke-width="11"/>
+<path d="M46 111C-48 175 51 203 186 119S166 42 160 45" stroke-width="4"/>
+</g>
+<path fill="var(--orange)" stroke="var(--paper)" stroke-width="4" d="M144 31c4 30 9 36 37 40-28 4-33 10-37 40-4-30-9-36-37-40 28-4 33-10 37-40ZM56 142l7 14 15 5-15 6-7 14-6-14-15-6 15-5Z"/>
+<text font-family="Mono,monospace" font-size="12" letter-spacing="3.3" fill="currentColor"><textPath href="#circle" startOffset="6%">JOAQUIM ORLANDO</textPath><textPath href="#circle" startOffset="55%">BRAGA • PORTUGAL</textPath></text>
+</svg>
+<h1>Joaquim <span>Orlando</span></h1>
+<p class="street">Rua Nova de Santa Cruz, Braga</p><p class="hint"><span data-pt>Ligue para confirmar o horário.</span><span data-en>Call to check opening hours.</span></p>
+<div class="actions">
+<a href="tel:+351918046893"><svg viewBox="0 0 24 24"><path d="M8 3H4Q2 3 3 7C5 15 10 20 18 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></svg><span data-pt>Ligar ao salão</span><span data-en>Call the salon</span></a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=Joaquim+Orlando+Cabeleireiro%2C+Braga&amp;destination_place_id=ChIJN1GB4Jj-JA0R5dFHOrg2ru4"><span data-pt>Como chegar</span><span data-en>Directions</span><svg viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+</section>
+<section class="guide">
+<div><h2><span data-pt>Como quer o corte?</span><span data-en>How would you like it?</span></h2>
+<p data-pt>Para quem atende em inglês, três formas de confirmar o corte antes de começar.</p><p data-en>Pick a phrase and show the Portuguese version to your hairdresser.</p></div>
+<div>
+<details open><summary><span data-pt>Só as pontas</span><span data-en>Just a trim</span></summary><p><span data-en>In Portuguese</span><span data-pt>Em inglês</span><q><span data-en><span lang="pt">Queria cortar só as pontas, sem perder muito comprimento.</span></span><span data-pt><span lang="en">Just the ends, please. I’d like to keep the length.</span></span></q></p></details>
+<details><summary><span data-pt>Mais curto dos lados</span><span data-en>Shorter on the sides</span></summary><p><span data-en>In Portuguese</span><span data-pt>Em inglês</span><q><span data-en><span lang="pt">Mais curto dos lados e um pouco mais comprido em cima, por favor.</span></span><span data-pt><span lang="en">Shorter on the sides and a little longer on top, please.</span></span></q></p></details>
+<details><summary><span data-pt>Tenho uma fotografia</span><span data-en>I have a photo</span></summary><p><span data-en>In Portuguese</span><span data-pt>Em inglês</span><q><span data-en><span lang="pt">Gosto deste corte. Acha que fica bem no meu cabelo?</span></span><span data-pt><span lang="en">I like this haircut. Would it work with my hair?</span></span></q></p></details>
+</div>
+</section>
+</main>
+<footer><div class="line"><span data-pt>Proposta visual de Tiago Silva · Página não oficial</span><span data-en>Design concept by Tiago Silva · Unofficial page</span><span>+351 918 046 893</span></div></footer>
+<script>
+const buttons = document.querySelectorAll('button');
+function choose(lang){
+ document.documentElement.lang=lang==='en'?'en':'pt-PT';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.lang===lang)));
+}
+buttons.forEach(b=>b.onclick=()=>choose(b.lang));
+if(location.hash==='#en'||(!location.hash&&navigator.language.startsWith('en')))choose('en');
+</script>
+</html>

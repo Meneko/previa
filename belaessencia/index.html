@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e9ddf1">
+<title>BelaEssência · Gualtar — Proposta visual</title>
+<style>
+@font-face{font-family:Public;src:url(fontes/public-sans-400-latin.woff2)}
+@font-face{font-family:Public;font-weight:600;src:url(fontes/public-sans-600-latin.woff2)}
+*{box-sizing:border-box}
+:root{--ink:#421d42;--lav:#e9ddf1;--milk:#fffaf6;--deep:#542053;--rule:#d8c8d2;--muted:#735b6d}
+body{margin:0;color:var(--ink);background:var(--milk);font:16px/1.45 Public,Arial,sans-serif}
+a{color:inherit;text-underline-offset:4px}svg{display:block;flex-shrink:0}
+a:focus-visible,button:focus-visible,label:has(input:focus-visible){outline:3px solid #aa4988;outline-offset:3px}
+h1,h2,p,fieldset{margin:0}fieldset{border:0;min-width:0;padding:0}
+h1,h2{font-family:'Times New Roman',serif;font-weight:400;line-height:1}
+header{background:var(--lav);position:relative;overflow:hidden;isolation:isolate}
+.hero,.body,.end{margin:auto;max-width:570px;padding-inline:clamp(20px,6vw,36px)}
+.hero{padding-block:26px 30px;position:relative}
+.place{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.055em}
+.flora{width:205px;position:absolute;top:-29px;right:-28px;z-index:-1;color:#673969}
+h1{font-size:clamp(51px,14vw,73px);letter-spacing:-.068em;margin:52px 0 7px}
+h1 em{letter-spacing:-.075em}
+.sub{font-size:14px;letter-spacing:-.025em}
+.body{padding-block:25px 20px}
+h2{font-size:clamp(29px,7vw,37px);letter-spacing:-.045em}
+.intro{color:var(--muted);font-size:14px;line-height:1.55;margin-top:8px;text-wrap:pretty}
+fieldset{margin-top:22px}
+legend,#note{font-weight:600;font-size:15px;letter-spacing:-.022em;padding:0;margin-bottom:8px}
+label,button,.map,.call{display:flex;align-items:center;cursor:pointer}
+label{position:relative;gap:11px;min-height:53px;letter-spacing:-.027em}
+label input{position:absolute;opacity:0;width:1px;height:1px}
+.services{border-bottom:1px solid var(--rule)}
+.services label{border-top:1px solid var(--rule);padding:0 3px}
+.services label:after{content:'';margin-left:auto;border-radius:50%;border:1px solid #a68a9f;flex:none;width:17px;height:17px}
+.services label:has(input:checked):after{box-shadow:inset 0 0 0 4px var(--milk);background:var(--ink);border-color:var(--ink)}
+.services label:has(input:checked){font-weight:600}
+.when{display:grid;grid-template-columns:1fr 1fr 1.24fr;gap:7px}
+.when label{border-radius:8px;border:1px solid #c9b6c4;justify-content:center;min-height:46px;font-size:14px;gap:6px;line-height:1.15;text-align:center;padding:0 5px}
+.when label:has(input:checked){border-color:var(--deep);background:var(--lav);box-shadow:inset 0 0 0 .5px var(--deep);font-weight:600}
+@media(hover:hover){label:hover{color:#8f4977}button:not(:disabled):hover{background:#713769}}
+#letter{margin:22px 0 14px;padding:17px 18px;background:#f2eaf5;border-radius:10px}
+#letter[hidden]{display:none}
+#message{font:20px/1.28 'Times New Roman',serif;letter-spacing:-.016em;user-select:all}
+#note{margin-bottom:6px}
+button,.call{width:100%;border-radius:40px;min-height:50px;justify-content:center;gap:10px;font:600 15px Public,Arial,sans-serif;letter-spacing:-.02em}
+button{color:white;background:var(--deep);border:0;margin-top:20px}
+button:disabled{background:#e8dfe3;color:#705b6a;cursor:default}
+.call{font-size:14px;text-decoration:none;margin-top:3px}
+.call:hover{text-decoration:underline}
+#feedback{font-size:14px;line-height:1.4;text-align:center}
+#feedback:not(:empty){margin-top:10px}
+.end{padding-bottom:20px}
+.map{border-block:1px solid var(--rule);padding:15px 0;gap:10px;font-size:14px;text-decoration:none;letter-spacing:-.02em}
+.map:hover span{text-decoration:underline}
+.map svg:last-child{margin-left:auto}
+.end p{font-size:12px;color:var(--muted);margin:18px 0 0}
+@media(max-width:365px){.flora{width:171px;top:-20px;right:-20px}.when label{font-size:13px}.services label{font-size:15px;gap:7px}.when svg{display:none}.map{font-size:13px;gap:6px}}
+@media(min-width:850px){
+.page{display:grid;grid-template-columns:46% 54%;grid-template-rows:1fr auto;min-height:100svh}
+header{grid-row:1/3;display:flex;align-items:center}
+.hero{padding-top:190px;position:static;width:100%;max-width:630px}
+.flora{width:min(37vw,510px);top:-35px;right:-4%}
+h1{font-size:min(7.7vw,105px);margin-top:30px}
+.sub{font-size:17px}.body,.end{width:100%}.body{padding-block:clamp(40px,7vh,86px) 25px}.end{padding-bottom:30px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<div class="hero">
+<svg class="flora" viewBox="0 0 240 235" aria-hidden="true">
+<defs>
+<g id="petal" fill="#caa8da" stroke="currentColor" stroke-width="1.1">
+<path d="M0 0C-8-18-35-30-31-67Q-30-84-17-87Q-11-97-4-91C5-94 9-82 14-83C28-72 26-55 21-41C12-22 8-20 0 0Z"/>
+<g fill="none" stroke-width=".66">
+<path d="M0 0Q-5-49-17-87M0 0C-9-33-29-44-24-77M0 0Q-9-15-26-45M0 0Q-24-50-26-65M0 0Q-11-52-12-79M0 0Q-3-39-5-91M0 0Q-1-45 3-76M0 0Q5-54 9-82M0 0Q14-50 13-65M0 0Q18-44 21-63M0 0Q17-33 17-44"/>
+</g></g>
+<g id="leaf" stroke="currentColor" stroke-width=".85">
+<path fill="#a589ba" d="M0 0Q24-32 48-30C63-28 75-36 81-43C73-12 44-6 28-5Q10-4 0 0Z"/>
+<path fill="none" d="M0 0C23-17 63-17 81-43M10-6 28-20M18-9 37-24M30-13 48-27M44-17 58-26M54-20 69-31M14-7 32-8M27-12 43-12M39-15 52-15"/>
+</g>
+</defs>
+<g fill="none" stroke="currentColor" stroke-width="1.7">
+<path d="M130 77C113 151 160 160 252 241M134 80C116 150 164 161 256 241"/>
+<path d="M165 165Q148 154 106 151M168 167Q183 148 226 112"/>
+</g>
+<use href="#leaf" transform="translate(165 165) rotate(-133) scale(.73)"/>
+<use href="#leaf" transform="translate(168 167) rotate(-6) scale(1.1)"/>
+<use href="#leaf" transform="translate(216 206) rotate(-6) scale(.82)"/>
+<g transform="translate(137 63) rotate(-20)">
+<use href="#petal" transform="rotate(15) scale(1.1)"/>
+<use href="#petal" transform="rotate(62)"/>
+<use href="#petal" transform="rotate(105) scale(.98)"/>
+<use href="#petal" transform="rotate(144) scale(.99)"/>
+<use href="#petal" transform="rotate(190) scale(.9)"/>
+<use href="#petal" transform="rotate(235) scale(1.08)"/>
+<use href="#petal" transform="rotate(282)"/>
+<use href="#petal" transform="rotate(325) scale(1.16)"/>
+<use href="#petal" transform="rotate(40) scale(.7)"/>
+<use href="#petal" transform="rotate(128) scale(.64)"/>
+<use href="#petal" transform="rotate(213) scale(.61)"/>
+<use href="#petal" transform="rotate(301) scale(.65)"/>
+<circle r="19" fill="#693764"/><circle r="15" fill="none" stroke="#f8d7bf" stroke-dasharray="1 3" stroke-width="5"/><circle r="8" fill="#f3c59d"/><circle r="8" fill="none" stroke="#693764" stroke-width="4" stroke-dasharray="1 2"/>
+</g>
+</svg>
+<div class="place"><svg width="20" height="20" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M15 27Q2 12 15 2Q28 12 15 27ZM15 27Q1 28 1 11Q14 12 15 27Q16 12 29 11Q29 28 15 27Z"/></svg>Gualtar, Braga</div>
+<h1>Bela<em>Essência</em></h1>
+<p class="sub">Instituto de beleza e bem-estar</p>
+</div>
+</header>
+<main class="body">
+<h2>Consultar disponibilidade</h2>
+<p class="intro">Escolha a sessão e o período. Use a mensagem no Instagram ou ligue para o instituto.</p>
+<div id="choices">
+<fieldset><legend>Que sessão procura?</legend>
+<div class="services">
+<label><input name="service" type="radio" value="uma massagem de relaxamento"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" aria-hidden="true"><path d="M2 8q5-5 10 0t10 0M2 12q5-5 10 0t10 0M2 16q5-5 10 0t10 0"/></svg>Massagem de relaxamento</label>
+<label><input name="service" type="radio" value="uma sessão de Reiki"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M10 3Q10 13 1 13Q10 13 10 23Q10 13 19 13Q10 13 10 3ZM18 1Q18 6 13 6Q18 6 18 11Q18 6 23 6Q18 6 18 1Z"/></svg>Reiki</label>
+</div>
+</fieldset>
+<fieldset><legend>Qual é a sua preferência?</legend>
+<div class="when">
+<label><input type="radio" name="time" value="de manhã"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5" aria-hidden="true"><path d="M1 15H21M5 18H17M5 15A6 6 0 0 1 17 15M11 3V6M2 7 4 9M20 7 18 9"/></svg>Manhã</label>
+<label><input type="radio" name="time" value="à tarde"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="5"/><path d="M1 11H3M19 11H21M11 1V3M11 19V21M4 4 5 5M17 17 18 18M4 18 5 17M17 5 18 4"/></svg>Tarde</label>
+<label><input type="radio" name="time" value="">Indiferente</label>
+</div>
+</fieldset>
+</div>
+<div aria-live="polite">
+<div id="letter" hidden><p id="note">A sua mensagem</p><p id="message"></p></div>
+</div>
+<button type="button" disabled><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="13" height="14" rx="2"/><path d="M4 16H3V4Q3 2 5 2H15V4"/></svg>Copiar mensagem</button>
+<p id="feedback" role="status"></p>
+<a class="call" href="tel:+351912561595"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3H4Q2 3 3 7C5 15 10 20 18 21Q21 22 21 19V16L16 14L14 16Q10 14 8 10L10 8Z"/></svg>Ligar para 912 561 595</a>
+<noscript>Para preparar a mensagem, ative o JavaScript ou ligue diretamente ao instituto.</noscript>
+</main>
+<footer class="end">
+<a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=BelaEss%C3%AAncia+Instituto+de+Beleza%2C+R.+da+Estrada+Nova+77%2C+4710-090+Braga&amp;destination_place_id=ChIJQ7p6RaX9JA0Rd5v2rMc2dFU">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12Z"/><circle cx="12" cy="10" r="3"/></svg><span>Rua da Estrada Nova, 77 · Gualtar</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M6 5H19V18"/></svg>
+</a>
+<p>Proposta visual de Tiago Silva · Página não oficial</p>
+</footer>
+</div>
+<script>
+const message=document.querySelector('#message'), letter=document.querySelector('#letter');
+const copy=document.querySelector('button'), feedback=document.querySelector('#feedback');
+function update(){
+ const service=document.querySelector('[name=service]:checked'), period=document.querySelector('[name=time]:checked');
+ feedback.textContent='';
+ copy.disabled=letter.hidden=!(service&&period);
+ if(letter.hidden)return;
+ message.textContent='Olá! Têm vaga'+(period.value?' '+period.value:'')+' para '+service.value+'? Quanto tempo dura a sessão e qual é o preço?';
+}
+document.querySelector('#choices').addEventListener('change',update);
+window.addEventListener('pageshow',update);
+copy.addEventListener('click',async()=>{
+ const text=message.textContent;
+ try{
+  await navigator.clipboard.writeText(text);
+  if(text===message.textContent)feedback.textContent='Mensagem copiada. Cole-a na conversa do Instagram.';
+ }catch{
+  if(text!==message.textContent)return;
+  const selection=window.getSelection();
+  selection.selectAllChildren(message);
+  feedback.textContent='Use a opção Copiar no texto selecionado.';
+ }
+});
+</script>
+</body>
+</html>

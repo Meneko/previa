@@ -51,6 +51,9 @@ footer{color:#d7bfb4;padding:0 16px 22px;font-size:12px}
 footer span{padding:16px 0 0;display:block;margin:auto;max-width:740px;border-top:1px solid #f5ded33d}
 @media(min-width:730px){.cover{padding:23px}.sheet{padding:32px 38px 44px}.hero{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;margin-top:22px}.crest{font-size:14px;gap:20px}.etching{width:94%;margin:0}.title{font-size:17px}h1{font-size:clamp(56px,8.2vw,98px)}.address{font-size:24px}.address span{font-size:17px}.story{padding:46px 24px 33px}.story p{font-size:18px}}
 @media(max-width:365px){.sheet{padding-inline:13px}.cover{padding:11px}.actions a{font-size:14px;gap:5px}.actions svg{width:16px}.line{gap:10px}.line::after,.line::before{width:18px}.address span{font-size:14px}}
+footer .pedido-site{display:inline-flex;align-items:center;gap:7px;min-height:44px;max-width:100%;margin-top:3px;color:inherit;font:inherit;font-size:13px;letter-spacing:normal;line-height:1.55;text-decoration:underline;text-underline-offset:3px}
+footer .pedido-site svg{flex:none}
+footer .pedido-site:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -131,7 +134,9 @@ footer span{padding:16px 0 0;display:block;margin:auto;max-width:740px;border-to
 </details>
 </section>
 </main>
-<footer><span>Proposta visual de Tiago Silva · Página não oficial</span></footer>
+<footer><span>Proposta visual de Tiago Silva · Página não oficial</span>
+<a class="pedido-site" href="https://wa.me/351928492505?text=Ol%C3%A1%2C%20Tiago%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Barbearia%20Vasconcelos.%20Pode%20enviar-me%20um%20or%C3%A7amento%20e%20dizer%20o%20que%20est%C3%A1%20inclu%C3%ADdo%3F" target="_blank" rel="noopener noreferrer" title="WhatsApp · Tiago Silva"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17a9.5 9.5 0 1 1 3.5 3L2 22Z"/><path d="M9 7 7 8c0 4 5 9 9 9l1-2-3-2-1 1-3-3 1-1Z"/></svg>Pedir orçamento ao Tiago para este site</a>
+</footer>
 <script>
 const brush=document.getElementById('bristles');
 for(let i=-35; i<=35; i++){
